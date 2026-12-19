@@ -1,47 +1,64 @@
-# ESERCIZIO: Laravel Boolfolio - API
+# 💼 Laravel Boolfolio – Portfolio & API
 
-> [!NOTE]
->
-> nome repo: laravel-api
+Applicazione web sviluppata con **Laravel** per la gestione di un portfolio professionale, caratterizzata da un'area pubblica e un back-office riservato agli utenti autenticati.
 
+Il progetto nasce come esercitazione pratica per approfondire lo sviluppo di applicazioni full-stack, la gestione dei database relazionali, l'autenticazione degli utenti e la comunicazione tra backend e frontend attraverso API.
 
-### DESCRIZIONE:
+## ⚙️ Funzionalità
 
-#### Milestone 1:
-Aggiungiamo al nostro progetto Laravel una nuovo Api/ProjectController. 
-Questo controller risponderà a delle richieste via API e si occuperà di restituire la lista dei progetti presenti nel database in formato json.
+- Homepage di presentazione professionale.
+- Sistema di autenticazione con login e registrazione.
+- Dashboard amministrativa riservata.
+- Gestione dei progetti del portfolio.
+- Gestione delle tecnologie.
+- Gestione delle tipologie di clienti.
+- Interfaccia CRUD per la gestione delle tipologie.
+- Visualizzazione delle informazioni relazionate.
 
-#### Milestone 2:
-Testiamo la chiamata API tramite Insomnia e assicuriamoci di ricevere i dati correttamente.
+## 🔗 Architettura e API
 
-#### Milestone 3:
-nome repo 2: vite-boolfolio
-Iniziamo ad occuparci della parte front-office della nostra applicazione: creiamo un nuovo progetto Vue 3 con Vite e installiamo axios.
-Colleghiamo questo progetto ad una repo separata.
+L'esercitazione prevede la separazione tra backend e frontend attraverso due applicazioni distinte:
 
-#### Milestone 4:
-Nel componente principale della nostra Vue App facciamo una chiamata API all’endpoint costruito nel progetto Laravel (milestone 1) e recuperiamo tutti i progetti dal nostro back-end.
-Stampiamo in console i risultati e verifichiamo di ricevere i dati correttamente.
+- **Laravel API:** gestione della logica applicativa, del database e degli endpoint per la restituzione dei dati in formato JSON.
+- **Vite Boolfolio:** applicazione frontend basata su Vue 3, con Axios per la comunicazione con il backend.
 
-#### Milestone 5:
-Creiamo un nuovo componente ProjectCard, che corrisponde ad una card per visualizzare un progetto. Utilizziamo questo componente per visualizzare tutti i progetti ricevuti tramite API.
+## 🛠️ Stack tecnologico
 
-#### Bonus:
-Gestire la paginazione dei risultati.
+- **PHP / Laravel** – Backend e logica applicativa.
+- **HTML5 / CSS3** – Struttura e interfaccia grafica.
+- **Vue 3 / Vite** – Frontend previsto dall'architettura del progetto.
+- **Axios** – Comunicazione con le API.
+- **JSON** – Formato di interscambio dei dati.
 
-### Prosecuzione dell'esercitazione:
+## 📸 Anteprima
 
-Ttask da completare:
-- aggiungere una pagina di dettaglio di progetto (frontend);
-- aggiungere sistema di paginazione (frontend);
-- La pagina di dettaglio dovrà avere tutte le informazioni del progetto e le informazioni relazionate.
+<table>
+  <tr>
+    <td width="50%">
+      <img src="screenshots/LaravelAPI_login.png" width="100%">
+    </td>
+    <td width="50%">
+      <img src="screenshots/LaravelAPI_registrazione.png" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><i>Accesso utente</i></td>
+    <td align="center"><i>Registrazione utente</i></td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img src="screenshots/LaravelAPI_gestione.png" width="100%">
+    </td>
+    <td width="50%">
+      <img src="screenshots/LaravelAPI_dettaglio.png" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><i>Gestione back-office</i></td>
+    <td align="center"><i>Visualizzazione dettaglio</i></td>
+  </tr>
+</table>
 
-#### I bonus:
-1. Aggiungere campi e sistema di filtro sul backend (in draft, in evidenza);
-2. Aggiungere sistema di filtro sul frontend (in evidenza), mostrando i relativi progetti in homepage;
-3. Aggiungere un campo di ricerca per titolo (frontend / backend);
-4. Creazione di un nuovo progetto da frontend (base);
-5. Creazione di un nuovo progetto da frontend con caricamento immagine.
+---
 
-
-##### © byHYONS™
+© byHYONS™
